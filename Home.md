@@ -1,5 +1,3 @@
-# Welcome
-
 ## Login ##
 
 Which options you have for a Login you'll find here -> 
