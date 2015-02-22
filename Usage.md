@@ -1,5 +1,3 @@
-# Usage #
-
 ## Date View ##
 
 This is your Main Frame.
